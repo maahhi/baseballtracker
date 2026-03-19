@@ -1,0 +1,8 @@
+opencv-python
+numpy
+torch
+torchvision
+ultralytics
+typing-extensions
+pathlib
+argparse
